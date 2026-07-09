@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import image from "../assets/outter frame.png"
 
 export default function ServicesSection() {
   const [activeService, setActiveService] = useState('01');
@@ -63,7 +64,7 @@ export default function ServicesSection() {
           <div className="lg:col-span-6 w-full lg:sticky lg:top-24">
             <div className="rounded-[32px] overflow-hidden bg-neutral-100 border border-[#EADED7]/50 shadow-sm aspect-square md:max-h-[500px] w-full">
               <img 
-                src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&q=80&w=800" 
+                src={image}
                 alt="UX wireframing process and asset sketches mapping layout"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-105"
               />

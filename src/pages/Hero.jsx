@@ -1,10 +1,9 @@
-import React, { useState } from 'react';
+import React from 'react';
+import image from "../assets/Image.png"
 
 export default function Hero() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-
   const clients = [
-    { name: 'Verizon', logo: 'https://images.unsplash.com/photo-1614680376593-902f74fa0d41?auto=format&fit=crop&w=100&h=40&q=80' }, // Placeholder for representation
+    { name: 'Verizon', logo: 'https://images.unsplash.com/photo-1614680376593-902f74fa0d41?auto=format&fit=crop&w=100&h=40&q=80' }, 
     { name: 'Lenovo', logo: 'https://images.unsplash.com/photo-1614680376739-414d95ff43df?auto=format&fit=crop&w=100&h=40&q=80' },
     { name: 'Slack', logo: 'https://images.unsplash.com/photo-1614028674026-a65e31bfd27c?auto=format&fit=crop&w=100&h=40&q=80' },
     { name: 'YouTube', logo: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=100&h=40&q=80' },
@@ -14,59 +13,13 @@ export default function Hero() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#FBF7F4] text-[#2D2D2D] font-serif relative overflow-hidden selection:bg-[#7C3AED] selection:text-white">
-      
-      <header className="border-b border-[#EADED7] px-6 lg:px-16 py-5 flex items-center justify-between bg-[#FBF7F4]/90 backdrop-blur-md sticky top-0 z-50">
-        <div className="text-xl font-bold tracking-tight text-[#1A1A1A] font-sans">logo</div>
-        <nav className="hidden md:flex items-center space-x-8 text-sm font-sans tracking-wide text-[#555555]">
-          <a href="#home" className="hover:text-black font-semibold text-black transition-colors">Home</a>
-          <a href="#about" className="hover:text-black transition-colors">About</a>
-          <a href="#services" className="hover:text-black transition-colors">Services</a>
-          <a href="#portfolio" className="hover:text-black transition-colors">portfolio</a>
-          <a href="#blog" className="hover:text-black transition-colors">blog</a>
-          <a href="#contact" className="hover:text-black transition-colors">contact</a>
-        </nav>
-
-        <div className="hidden md:block">
-          <button className="bg-[#1A1A1A] text-white text-xs font-sans px-5 py-2.5 rounded-full hover:bg-black transition-all transform hover:scale-105 shadow-md">
-            let's Connect
-          </button>
-        </div>
-
-        <button 
-          onClick={() => setIsMenuOpen(!isMenuOpen)}
-          className="md:hidden text-[#1A1A1A] focus:outline-none"
-        >
-          <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            {isMenuOpen ? (
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12"/>
-            ) : (
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16"/>
-            )}
-          </svg>
-        </button>
-      </header>
-
-      {isMenuOpen && (
-        <div className="md:hidden fixed inset-x-0 top-[65px] bg-[#FBF7F4] border-b border-[#EADED7] z-40 p-6 flex flex-col space-y-4 font-sans animate-fadeIn">
-          <a href="#home" className="text-lg text-black font-medium">Home</a>
-          <a href="#about" className="text-lg text-[#555555]">About</a>
-          <a href="#services" className="text-lg text-[#555555]">Services</a>
-          <a href="#portfolio" className="text-lg text-[#555555]">Portfolio</a>
-          <a href="#blog" className="text-lg text-[#555555]">Blog</a>
-          <a href="#contact" className="text-lg text-[#555555]">Contact</a>
-          <button className="bg-[#1A1A1A] text-white text-sm py-3 rounded-full w-full">
-            let's Connect
-          </button>
-        </div>
-      )}
-
-      <main className="max-w-7xl mx-auto px-6 lg:px-16 pt-12 pb-20 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center relative">
+    <div id="home" className="w-full">
+      <main className="max-w-7xl mx-auto px-6 lg:px-16 pt-12 pb-20 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center relative min-h-[calc(100vh-80px)]">
         
         <div className="lg:col-span-7 flex flex-col space-y-6 z-10">
           <div className="flex items-center space-x-3 text-sm tracking-wider font-sans font-semibold text-[#1A1A1A]">
             <span className="w-6 h-[1px] bg-[#1A1A1A]"></span>
-            <span>Portf́lio</span>
+            <span>Portfolio</span>
           </div>
 
           <h1 className="text-start text-5xl md:text-7xl lg:text-8xl tracking-tight text-[#1A1A1A] leading-[1.05] font-normal">
@@ -99,7 +52,6 @@ export default function Hero() {
         </div>
 
         <div className="lg:col-span-5 relative flex justify-center lg:justify-end items-center mt-8 lg:mt-0">
-          
           <div className="absolute left-0 top-1/3 lg:-left-12 z-20 hidden md:block">
             <div className="relative w-24 h-24 flex items-center justify-center animate-[spin_20s_linear_infinite]">
               <svg className="w-full h-full" viewBox="0 0 100 100">
@@ -117,7 +69,7 @@ export default function Hero() {
           <div className="relative w-72 h-96 sm:w-80 sm:h-[430px] md:w-[400px] md:h-[480px] rounded-t-full border border-[#EADED7] bg-gradient-to-b from-[#F2ECE7] to-transparent p-3 shadow-inner">
             <div className="w-full h-full rounded-t-full overflow-hidden border border-[#EADED7]">
               <img 
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600" 
+                src={image} 
                 alt="Loujain Muhammed Profile portrait" 
                 className="w-full h-full object-cover object-center scale-105 grayscale-[15%] contrast-[105%]"
               />

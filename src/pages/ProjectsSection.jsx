@@ -1,4 +1,10 @@
 import React, { useState } from 'react';
+import image1 from "../assets/image 599 (1).png"
+import image2 from "../assets/image 599 (2).png"
+import image3 from "../assets/image 599 (3).png"
+import image4 from "../assets/image 599 (4).png"
+import image5 from "../assets/image 599 (5).png"
+import image6 from "../assets/image 599 (6).png" 
 
 export default function ProjectsSection() {
   const initialProjects = [
@@ -6,38 +12,38 @@ export default function ProjectsSection() {
       id: '01',
       title: 'Portflio',
       tags: ['UI-UX Designer', 'Product Design'],
-      image: 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=600', 
+      image: image1,
     },
     {
       id: '02',
       title: 'fashion App',
       tags: ['UI-UX Designer', 'Product Design'],
-      image: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&q=80&w=600', 
+      image: image2,
     },
     {
       id: '03',
       title: 'Real State web',
       tags: ['UI-UX Designer', 'Product Design'],
-      image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=600', 
+      image: image3,
     },
     {
       id: '03-b', 
       realIndex: '03',
       title: 'Mangement Web',
       tags: ['Ui Design', 'Prototyping'],
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600',
+      image: image4,
     },
     {
       id: '04',
       title: 'fashion App',
       tags: ['UI-UX Designer', 'Product Design'],
-      image: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&q=80&w=600', 
+      image: image5,
     },
     {
       id: '06',
       title: 'Pet App',
       tags: ['UI-UX Designer', 'Product Design'],
-      image: 'https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=600', 
+      image: image6,
     }
   ];
 
